@@ -5,8 +5,8 @@ Play the demo of **Quest & Dialogue System**, an Unreal Engine plugin by heyheyt
 ## Download
 
 - [Latest release](../../releases/latest): `QuestsDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `QuestsDemo21.exe`.
-- The demo shows the plugin's version 2.1.0, the same one sold on Fab.
+- Unzip it anywhere and run `QuestsDemo22.exe`.
+- The demo shows the plugin's version 2.2.0, the same one sold on Fab.
 
 ## Controls
 
@@ -19,6 +19,7 @@ Play the demo of **Quest & Dialogue System**, an Unreal Engine plugin by heyheyt
 | Talk, next line, pick a reply | As each prompt shows |  |
 | Quest log | Tab, J | View |
 | Quests at the side | Q | D-pad up |
+| Track, untrack a quest | Its button in the quest log | |
 | Controls card | I | D-pad down |
 | Guide | G | D-pad right |
 | Save, load | F5, F9 |  |
