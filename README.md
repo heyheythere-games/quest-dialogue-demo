@@ -1,12 +1,13 @@
-# Quest & Dialogue System: playable demo
+# Quest & Dialogue System · Windows demo
 
-Play the demo of **Quest & Dialogue System**, an Unreal Engine plugin by heyheythere, before you buy it.
+Bring Mira her glowcaps, then decide whether to keep Sela’s secret. Check the journal to see what your decisions changed.
 
 ## Download
 
-- [Latest release](../../releases/latest): `QuestsDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `QuestsDemo22.exe`.
-- The demo shows the plugin's version 2.2.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/quest-dialogue-demo/releases/latest) for Windows 10 or 11.
+Extract **QuestsDemo23-Win64.zip** and run **QuestsDemo23.exe**.
+
+This demo shows version 2.3.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -29,5 +30,4 @@ Play the demo of **Quest & Dialogue System**, an Unreal Engine plugin by heyheyt
 
 ## More
 
-- Guide: https://heyheythere.com/docs/quest-dialogue/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/quest-dialogue/) · [Support](mailto:spyridwn.pd@gmail.com)
