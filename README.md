@@ -5,9 +5,11 @@ Bring Mira her glowcaps, then decide whether to keep Sela’s secret. Check the 
 ## Download
 
 [Get the 64-bit Windows demo](https://github.com/heyheythere-games/quest-dialogue-demo/releases/latest) for Windows 10 or 11.
-Extract **QuestsDemo23-Win64.zip** and run **QuestsDemo23.exe**.
+Extract **QuestsDemo24-Win64.zip** and run **QuestsDemo24.exe**.
 
-This demo shows version 2.3.0. The version available on Fab may differ while updates are under review.
+This demo shows version 2.4.0. The version available on Fab may differ while updates are under review.
+
+The conversation tester runs in Unreal Editor with the plugin. [Try both endings in the editor](https://heyheythere.com/docs/quest-dialogue/graph/#test-a-conversation).
 
 ## Controls
 
